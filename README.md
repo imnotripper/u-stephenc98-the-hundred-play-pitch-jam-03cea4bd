@@ -19,6 +19,10 @@ Exactly four lines, plain text.
 
 The replay engine is not a feature bolted onto the game — it *is* the game. Mapping is the verb, and the thing being mapped regrows every night, so the core loop (chart a trail, mark a ruin, outrun the moss) is different every run by construction. The hook and the replay line are the same idea seen from two sides: the moss eats your map, and the forest grows a new one. That is why the pitch reads as one idea instead of four: every line serves the regrowing map.
 
+## Why this pitch
+
+"Mosslight Cartographers" works as a hundred-play pitch because it promises a repeatable loop rather than a single gimmick: map a living forest, one expedition per sitting, and let the regrowth deal you a new problem each time. A hundred plays is not a hope stapled onto the premise — it is what the premise produces every time you sit down. The forest changes, the verb stays satisfying, and the next expedition is always one dawn away.
+
 ## Why it wins the judge's brief
 
 The brief judges replayability first, then originality, clarity and buildability.
