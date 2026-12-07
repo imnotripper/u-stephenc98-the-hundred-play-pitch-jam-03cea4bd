@@ -1,0 +1,49 @@
+P1. Mosslight Cartographers
+Hook: You map a forest that regrows every night — and the moss eats your map by dawn.
+Core loop: In your first 30 seconds, chart one trail, mark one ruin, and outrun the moss swallowing the path behind you.
+Why replay: Every run regrows the rivers, ruins and shortcuts, so no two maps — and no two routes home — ever match.
+
+P2. Last Shift at the Lighthouse
+Hook: One keeper, one lamp, one storm that never ends.
+Core loop: In your first 30 seconds, keep the light turning while the sea throws a new hazard at the rocks.
+Why replay: Every storm draws a different hazard deck and a different coastline to defend.
+
+P3. Pocket Parliament
+Hook: You are the only honest MP in a parliament of liars.
+Core loop: In your first 30 seconds, trade one vote before the scandal breaks.
+Why replay: Every run deals a new coalition, a new scandal and a new price for your vote.
+
+P4. Graveyard Shift: Vending Machine
+Hook: The vending machine at the end of the world restocks itself.
+Core loop: In your first 30 seconds, serve one ghost customer and guess what they died wanting.
+Why replay: The ghost queue is shuffled every night, and every ghost remembers how you treated them.
+
+P5. Undo Button Tycoon
+Hook: You run a shop that sells second chances.
+Core loop: In your first 30 seconds, rewind one customer's worst moment and charge for the rewrite.
+Why replay: Every customer brings a new disaster, and every rewind costs a piece of your own past.
+
+P6. The Cartographer's Cat
+Hook: A cat knocks your map off the table and the world changes.
+Core loop: In your first 30 seconds, chase the cat through a dungeon it just rearranged.
+Why replay: The cat's route is random every run and it hides a different treasure each time.
+
+P7. Seed Vault Heist
+Hook: Steal the last seeds on Earth from a vault that grows its own guards.
+Core loop: In your first 30 seconds, grab one seed pod before the vines wake.
+Why replay: The vault regrows a new layout, new guards and new seed combos every heist.
+
+P8. Apology Hotline
+Hook: You answer the phone for villains who want to say sorry.
+Core loop: In your first 30 seconds, talk one villain down without laughing.
+Why replay: A new villain, a new crime and a new excuse every call, and your rating follows you.
+
+DUEL (pairwise vs the brief — replayability FIRST, then originality, clarity, buildability):
+- Winner: P1 Mosslight Cartographers. Replayability is the whole game, not a feature: the map itself regrows (rivers, ruins, shortcuts), so the core loop — charting — is different every run by construction. Original setting (mapping as the verb), clear in four lines, buildable as a small tile-map game.
+- Runner-up: P7 Seed Vault Heist — same regrowing-map engine, but "steal seeds before vines wake" is a stealth timer the field will repeat; P1's mapping verb is rarer.
+- P5 is replayable but its cost ("a piece of your own past") is hard to read in one line.
+- P4's "ghosts remember you" is a nice hook but strains buildability as a small game.
+- P3 is replayable yet reads like a political sim, not a 30-second loop.
+- P2 is tower defence in a lighthouse coat; P6's chase-the-cat loop is thin; P8 is dialogue-heavy for a small build.
+
+Anchors (resolved pitch comps): previous game-pitch winners won on a replay engine stated in the Why-replay line, not on the hook alone; applied here — the winner's Why-replay line IS the engine (regrowing map), and the core loop uses it in the first 30 seconds.
